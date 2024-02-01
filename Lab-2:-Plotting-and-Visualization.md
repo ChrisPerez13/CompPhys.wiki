@@ -41,16 +41,16 @@ plt.axvline(-np.std(gauss_values),color='cyan',linestyle='--')
 ```
 
 # Important Figures
-Image of Star Data 
+## Image of Star Data 
 ![image](https://github.com/ChrisPerez13/CompPhys/assets/92992501/4a1be86c-4dcd-484e-95cc-bd06d3b626d3)
 
-Image of Sin and Cos 
+## Image of Sin and Cos 
 ![image](https://github.com/ChrisPerez13/CompPhys/assets/92992501/d974be72-ca4e-4ba0-b8a1-883b90018a75)
 
-Custom Image 
+## Custom Image 
 ![image](https://github.com/ChrisPerez13/CompPhys/assets/92992501/de524cd9-853b-435e-bf65-15f35196c4f9)
 
-Plot Showing Line of Best Fit
+## Plot Showing Line of Best Fit
 ![image](https://github.com/ChrisPerez13/CompPhys/assets/92992501/0c18fa30-d923-43df-a75d-f0d0fbdf937f)
 
 
