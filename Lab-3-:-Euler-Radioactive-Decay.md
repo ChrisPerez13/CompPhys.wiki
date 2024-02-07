@@ -28,7 +28,6 @@ plt.plot(t,n_nuclei,'ks')
 # plot the analytic solution using a solid black line
 analytic= No*np.exp((-t/tau))
 plt.plot(t,analytic,'k')
-
-![image](https://github.com/ChrisPerez13/CompPhys/assets/92992501/233f240b-efcc-4646-9e99-0dd495a690a0)
 ```
+![image](https://github.com/ChrisPerez13/CompPhys/assets/92992501/233f240b-efcc-4646-9e99-0dd495a690a0)
 
