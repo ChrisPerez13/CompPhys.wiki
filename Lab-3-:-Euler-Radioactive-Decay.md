@@ -31,3 +31,6 @@ plt.plot(t,analytic,'k')
 ```
 ![image](https://github.com/ChrisPerez13/CompPhys/assets/92992501/233f240b-efcc-4646-9e99-0dd495a690a0)
 
+## Effect of Time Step 
+The time step (dt) accuracy of the data means the smaller number means a more accurate and precise solution, while the larger time step leads to less accurate solutions. Smaller time steps could cause the code to run slower since more time points are being measured and more computations take place.
+![image](https://github.com/ChrisPerez13/CompPhys/assets/92992501/a95d6828-4313-430d-b667-96a33185fb68)
